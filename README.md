@@ -5,13 +5,13 @@
 An AI-powered fact-checking web application that evaluates news headlines, viral social media forwards, and articles to detect misinformation and generate a transparent credibility report.
 
 ## 🚀 Features
-- **Live Fact-Checking:** Cross-references claims against real-time web sources using Google Search grounding.
+- **AI Claim Verification:** Evaluates claims against factual knowledge and logical plausibility.
 - **Credibility Scoring (0–100):** Quantifies trustworthiness alongside a clear verdict (`Likely Authentic`, `Misleading / Unverified`, or `Likely Fake`).
 - **Explainable Analysis:** Highlights linguistic red flags (sensationalism, miracle claims, missing sources) and lists verified facts.
 
 ## 🛠️ Tech Stack
 - **Frontend & UI:** Streamlit (Python)
-- **AI & Grounding:** Google GenAI SDK (`gemini-2.5-flash` with Google Search tool)
+- **AI & Structured Output:** Google GenAI SDK (`gemini-3.8-flash` with Pydantic schema validation)
 
 ## ⚙️ How to Run Locally
 1. Clone this repository:
